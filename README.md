@@ -1,0 +1,34 @@
+# Web Book Reader - Agent Skill & Public MCP Server
+
+Public agent skill for **Web Book Reader** (`https://tienhiep.lyvuha.com`), connecting AI coding and research assistants to a read-only catalog of **2,675,058 multilingual books** across 452 languages, bilingual Original / Han-Viet / Vietphrase titles, 219,270 legal Public Domain classics, and 28-language offline AI audiobook specifications.
+
+## Install Skill (`skills.sh`)
+
+```bash
+npx skills add congkx123789/web-book-reader-skill
+```
+
+## Connect Directly via Remote MCP (No Auth Required)
+
+- **Endpoint:** `https://tienhiep.lyvuha.com/mcp` (Streamable HTTP, JSON-RPC 2.0)
+- **MCP Registry Name:** `com.lyvuha.tienhiep/web-book-reader`
+- **Docs:** https://tienhiep.lyvuha.com/guides/mcp-and-ai-agents.html
+
+```bash
+claude mcp add --transport http web-book-reader https://tienhiep.lyvuha.com/mcp
+```
+
+## Included Tools (All Read-Only)
+
+- `search_books` - Search 2.67M multilingual works by original, Han-Viet, Vietnamese, or English title or author.
+- `get_book_details` - Get structured bibliographic metadata, listening time estimate, and `access_mode`.
+- `list_catalog_hubs` - List all 14 canonical genres, 24 priority language hubs (including RTL Arabic, Hebrew, Persian), and top verified authors.
+- `get_app_downloads_and_voices` - Get official cross-platform downloads (iOS, Android, Windows, Linux, Web), 128 offline AI voices across 28 languages, and 10 BYOK translation APIs.
+
+## Copyright Policy
+
+Verified Public Domain and CC BY-SA 4.0 classics (~219,270 works) support legal free reading and `.txt` download (`access_mode: download_and_read`). Copyrighted works (~2,455,788 entries) are indexed strictly as factual bibliographic lookup records (`access_mode: catalog_lookup_only`) with zero copyrighted chapter text hosted.
+
+## License
+
+MIT

@@ -1,6 +1,6 @@
-# Web Book Reader - Agent Skill & Public MCP Server
+# Web Book Reader - Agent Skill, Public MCP Server & NLWeb Endpoint
 
-Public agent skill for **Web Book Reader** (`https://tienhiep.lyvuha.com`), connecting AI coding and research assistants to a read-only catalog of **2,675,058 multilingual books** across 452 languages, bilingual Original / Han-Viet / Vietphrase titles, 219,270 legal Public Domain classics, and 28-language offline AI audiobook specifications.
+Public agent skill and discovery hub for **Web Book Reader** (`https://tienhiep.lyvuha.com`), connecting AI coding, browser, and research assistants to a read-only catalog of **2,675,058 multilingual books** across 452 languages, bilingual Original / Han-Viet / Vietphrase titles, 219,270 legal Public Domain classics, and 28-language offline AI audiobook specifications.
 
 ## Install Skill (`skills.sh`)
 
@@ -8,11 +8,15 @@ Public agent skill for **Web Book Reader** (`https://tienhiep.lyvuha.com`), conn
 npx skills add congkx123789/web-book-reader-skill
 ```
 
-## Connect Directly via Remote MCP (No Auth Required)
+## Live Agentic Discovery Endpoints (No Auth Required)
 
-- **Endpoint:** `https://tienhiep.lyvuha.com/mcp` (Streamable HTTP, JSON-RPC 2.0)
-- **MCP Registry Name:** `com.lyvuha.tienhiep/web-book-reader`
-- **Docs:** https://tienhiep.lyvuha.com/guides/mcp-and-ai-agents.html
+- **Remote MCP Server (Streamable HTTP, JSON-RPC 2.0):** `https://tienhiep.lyvuha.com/mcp`
+- **Official MCP Registry:** `com.lyvuha.tienhiep/web-book-reader` (`v1.0.0`, verified & active)
+- **Microsoft NLWeb Ask API (Schema.org JSON-LD):** `https://tienhiep.lyvuha.com/ask` (`POST /ask` or `GET /ask?query=...`)
+- **W3C / Chrome WebMCP:** Auto-registers 4 read-only tools via `document.modelContext.registerTool` on `https://tienhiep.lyvuha.com/`
+- **Google A2A Agent Card:** `https://tienhiep.lyvuha.com/.well-known/agent-card.json`
+- **OpenAPI 3.1 Spec:** `https://tienhiep.lyvuha.com/.well-known/openapi.json`
+- **Official Docs:** https://tienhiep.lyvuha.com/guides/mcp-and-ai-agents.html
 
 ```bash
 claude mcp add --transport http web-book-reader https://tienhiep.lyvuha.com/mcp

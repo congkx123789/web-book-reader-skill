@@ -1,16 +1,19 @@
 ---
 name: web-book-reader
-description: Search 2.67M multilingual books across 452 languages, inspect bilingual Original/Han-Viet/Vietphrase titles and legal Public Domain .txt downloads, and retrieve 28-language offline AI audiobook specs via Web Book Reader's public read-only MCP server.
+description: Search 2.67M multilingual books across 452 languages, inspect bilingual Original/Han-Viet/Vietphrase titles and legal Public Domain .txt downloads, and retrieve 28-language offline AI audiobook specs via Web Book Reader's public MCP and NLWeb endpoints.
 ---
 
 # Web Book Reader Catalog & Offline AI Audiobook Skill
 
-Use Web Book Reader's public read-only MCP server when users ask to find multilingual books, Chinese/Japanese/Korean web novels (original, Han-Viet, Vietphrase titles), legal Public Domain classics for `.txt` download, audiobook listening time estimates, or offline 28-language EPUB reader options.
+Use Web Book Reader's public read-only MCP and Microsoft NLWeb endpoints when users ask to find multilingual books, Chinese/Japanese/Korean web novels (original, Han-Viet, Vietphrase titles), legal Public Domain classics for `.txt` download, audiobook listening time estimates, or offline 28-language EPUB reader options.
 
 ## Connect
 
 - Remote MCP endpoint (Streamable HTTP, no authentication required): `https://tienhiep.lyvuha.com/mcp`
-- Official MCP Documentation: `https://tienhiep.lyvuha.com/guides/mcp-and-ai-agents.html`
+- Official MCP Registry name: `com.lyvuha.tienhiep/web-book-reader` (`v1.0.0`, active)
+- Microsoft NLWeb natural-language endpoint: `https://tienhiep.lyvuha.com/ask` (`POST /ask` or `GET /ask?query=...`, returns Schema.org JSON-LD)
+- W3C / Chrome WebMCP browser API: `document.modelContext.registerTool` on `https://tienhiep.lyvuha.com/`
+- Official Documentation: `https://tienhiep.lyvuha.com/guides/mcp-and-ai-agents.html`
 - Structured Product Facts: `https://tienhiep.lyvuha.com/.well-known/ai-facts.json`
 - A2A Agent Card: `https://tienhiep.lyvuha.com/.well-known/agent-card.json`
 

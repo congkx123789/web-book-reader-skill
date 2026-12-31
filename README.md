@@ -29,6 +29,15 @@ claude mcp add --transport http web-book-reader https://tienhiep.lyvuha.com/mcp
 - `list_catalog_hubs` - List all 14 canonical genres, 24 priority language hubs (including RTL Arabic, Hebrew, Persian), and top verified authors.
 - `get_app_downloads_and_voices` - Get official cross-platform downloads (iOS, Android, Windows, Linux, Web), 128 offline AI voices across 28 languages, and 10 BYOK translation APIs.
 
+## Key Resources & Live Tools
+
+- [Web Book Reader Downloads](https://tienhiep.lyvuha.com/downloads) - Official installers and app builds for iOS, Android, Windows, Linux, and Web.
+- [Offline AI TTS & Audiobook Engine](https://tienhiep.lyvuha.com/tts) - 128 offline neural voices across 28 languages for local EPUB and TXT narration.
+- [Multilingual Book Catalog](https://tienhiep.lyvuha.com/catalog) - Browse 2.67M multilingual works, 14 canonical genres, and 219,270 legal Public Domain classics.
+- [MCP Server & AI Agents Guide](https://tienhiep.lyvuha.com/guides/mcp-and-ai-agents.html) - Endpoint documentation for Streamable HTTP MCP, Microsoft NLWeb, WebMCP, and A2A.
+- [Audiobook Time Calculator](https://tienhiep.lyvuha.com/guides/audiobook-time-calculator.html) - Estimate book narration length by word count, character count, and playback speed.
+- [EPUB Audiobook Apps Comparison](https://tienhiep.lyvuha.com/guides/epub-audiobook-apps-comparison.html) - Technical comparison of offline EPUB and TTS reader apps across platforms.
+
 ## Copyright Policy
 
 Verified Public Domain and CC BY-SA 4.0 classics (~219,270 works) support legal free reading and `.txt` download (`access_mode: download_and_read`). Copyrighted works (~2,455,788 entries) are indexed strictly as factual bibliographic lookup records (`access_mode: catalog_lookup_only`) with zero copyrighted chapter text hosted.
